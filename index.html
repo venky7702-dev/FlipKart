@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A demo online shopping website inspired by Flipkart.">
+  <title>FlipKart | Online Shopping</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="FlipKart home">FlipKart<span>Explore Plus ✦</span></a>
+    <label class="search-wrap">
+      <span aria-hidden="true">⌕</span>
+      <input id="searchInput" type="search" placeholder="Search for products, brands and more" aria-label="Search products">
+      <button id="searchBtn" aria-label="Search">Search</button>
+    </label>
+    <div class="header-actions">
+      <button class="login-btn" id="loginBtn">Login</button>
+      <a href="#products" class="nav-link">Become a Seller</a>
+      <button class="cart-button" id="cartToggle">🛒 Cart <b id="cartCount">0</b></button>
+    </div>
+  </header>
+
+  <nav class="categories" aria-label="Product categories">
+    <button class="category active" data-category="All">✦<span>All</span></button>
+    <button class="category" data-category="Mobiles">📱<span>Mobiles</span></button>
+    <button class="category" data-category="Electronics">💻<span>Electronics</span></button>
+    <button class="category" data-category="Fashion">👕<span>Fashion</span></button>
+    <button class="category" data-category="Home">🏠<span>Home</span></button>
+    <button class="category" data-category="Appliances">🧊<span>Appliances</span></button>
+    <button class="category" data-category="Beauty">✨<span>Beauty</span></button>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE BIG SHOPPING DAYS</p>
+        <h1>Find your next<br><span>favourite thing.</span></h1>
+        <p>Great picks. Great prices. A little joy in every delivery.</p>
+        <a href="#products" class="hero-cta">Shop now <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-label="Shopping bags illustration">
+        <div class="sun"></div><div class="bag bag-one">FK</div><div class="bag bag-two">★</div>
+        <div class="hero-tag">DEALS<br><strong>UP TO 60% OFF</strong></div>
+      </div>
+    </section>
+
+    <section class="deal-strip">
+      <div><strong>⚡ Top deals</strong><span>Fresh finds at exciting prices</span></div>
+      <div class="deal-note">Demo store · No real payments</div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading">
+        <div><p class="eyebrow">CURATED FOR YOU</p><h2>Popular products</h2></div>
+        <span id="resultCount" class="result-count"></span>
+      </div>
+      <div id="productGrid" class="product-grid" aria-live="polite"></div>
+      <p id="emptyState" class="empty-state" hidden>No products found. Try another search.</p>
+    </section>
+  </main>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR BAG</p><h2>Shopping cart</h2></div><button id="closeCart" class="icon-btn" aria-label="Close cart">✕</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer"><div class="total-row"><span>Subtotal</span><strong id="cartTotal">₹0</strong></div><p class="demo-note">Demo checkout only. No payment will be collected.</p><button id="checkoutBtn" class="checkout-btn">Continue to checkout</button></div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+  <footer><a class="brand footer-brand" href="#">FlipKart<span>Explore Plus ✦</span></a><p>A front-end demo shopping project built for learning.</p><p>© 2027 FlipKart Demo. Not affiliated with Flipkart Internet Pvt Ltd.</p></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
